@@ -9,7 +9,7 @@ Some projects I have attempted:
 
 Other fun things:
 - Fitness Tracker with NLP
-- Harmful Email checker
+- Harmful Email checker w/LAYA & Qwen
 - Agentic coding workflow w/Langchain
 
 _Updated: Oct 25, 2026_
