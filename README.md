@@ -8,8 +8,8 @@ Some projects I have attempted:
 - Redesigning UI/UX with AI skills and connectors
 
 Other fun things:
-- Fitness Tracker with NLP
-- Harmful Email checker w/LAYA & Qwen
-- Agentic coding workflow w/Langchain
+- Fitness Tracker using NLP and showing muscle use overlap
+- Harmful Email checker w/LAYA & Qwen, connecting Gmail API
+- Multi-Aagent coding workflows with review recursion and documentation
 
-_Updated: Oct 25, 2026_
+_Updated: Nov 3, 2026_
