@@ -1,12 +1,17 @@
-# AI-Assisted Portfolio
+# AI Portfolio
 
 This GitHub is where I experiment with AI.
 
-Some fun things:
-- Fitness Tracker using NLP and showing muscle use overlap
-- Harmful Email checker w/LAYA & Qwen, connecting Gmail API
-- Multi-Agent coding workflows with review recursion and documentation
-- Redesigning UI/UX with AI, impeccable and Claude design
-- AI software factory with Qwen, Codex, Claude Code, utilizing LangGraph for multi-agent orchestration
+Timeline:
+- (Apr '26) Used ChatGPT and Claude for the first time
+- (Apr '26) Fitness Tracker using NLP and showing muscle use overlap
+- (Apr '26) Music Synthesizer setting provider with NLP
+- (May '26) Attempted RAG pipeline for work documents
+- (Jun '26) Attempted coding agent handoff communicator
+- (Aug '26) UI/UX Redesign with AI skills, impeccable and Claude design
+- (Oct '26) Strict multi-agent workflow with LangChain, Code - Review - Document - Repeat
+- (Oct '26) Malicious Email checker w/LAYA (Local system-one model) & Qwen, connected with Gmail API
+- (Nov '26) AI software factory with Qwen, Codex, Claude Code, utilizing LangGraph for multi-agent orchestration
+- (Nov '26) Persona-based synthetic document generation multi-agent workflow w/Local MCP
 
-_Updated: Nov 27, 2026_
+_Updated: Dec 1, 2026_
